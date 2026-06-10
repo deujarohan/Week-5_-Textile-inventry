@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<VBox spacing="14" styleClass="page" xmlns:fx="http://javafx.com/fxml" fx:controller="com.textile.frontend.controller.InventoryController">
+    <ToolBar><TextField promptText="Search inventory"/><Label fx:id="lowStock" text="0 low stock" styleClass="warning"/><Pane HBox.hgrow="ALWAYS"/><Button text="Add fabric" styleClass="primary"/><Button text="Refresh" onAction="#refresh"/></ToolBar>
+    <TableView fx:id="table" VBox.vgrow="ALWAYS"/>
+</VBox>

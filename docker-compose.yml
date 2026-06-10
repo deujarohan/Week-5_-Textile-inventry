@@ -1,0 +1,44 @@
+services:
+  mysql:
+    image: mysql:8.4
+    environment:
+      MYSQL_DATABASE: textile_management
+      MYSQL_USER: textile
+      MYSQL_PASSWORD: ${DB_PASSWORD:-textile}
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:-root-change-me}
+    volumes:
+      - mysql-data:/var/lib/mysql
+    ports:
+      - "3306:3306"
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-uroot", "-p${MYSQL_ROOT_PASSWORD:-root-change-me}"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+  backend:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+    environment:
+      DB_URL: jdbc:mysql://mysql:3306/textile_management?useSSL=false&allowPublicKeyRetrieval=true
+      DB_USERNAME: textile
+      DB_PASSWORD: ${DB_PASSWORD:-textile}
+      JWT_SECRET: ${JWT_SECRET:-replace-this-with-a-random-secret-of-at-least-32-bytes}
+      ADMIN_EMAIL: ${ADMIN_EMAIL:-admin@textile.local}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:-ChangeMe123!}
+    depends_on:
+      mysql:
+        condition: service_healthy
+    ports:
+      - "8080:8080"
+  frontend:
+    profiles: ["desktop"]
+    build:
+      context: .
+      dockerfile: docker/Dockerfile.frontend
+    environment:
+      DISPLAY: ${DISPLAY:-host.docker.internal:0}
+    depends_on:
+      - backend
+volumes:
+  mysql-data:
