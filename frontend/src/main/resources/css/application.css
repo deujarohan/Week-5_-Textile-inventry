@@ -1,0 +1,17 @@
+.root { -fx-font-family: "Segoe UI"; -fx-font-size: 14px; -fx-background-color: #f4f6f8; }
+.sidebar { -fx-background-color: #17222b; -fx-padding: 24 14; }
+.sidebar .button { -fx-background-color: transparent; -fx-text-fill: #dce5ea; -fx-alignment: CENTER_LEFT; -fx-padding: 11 14; }
+.sidebar .button:hover { -fx-background-color: #253540; }
+.brand { -fx-text-fill: white; -fx-font-size: 20px; -fx-font-weight: bold; -fx-padding: 0 10 24 10; }
+.topbar { -fx-background-color: white; -fx-padding: 18 24; -fx-border-color: transparent transparent #dfe4e8 transparent; }
+.page-title { -fx-font-size: 22px; -fx-font-weight: bold; }
+.content, .page { -fx-padding: 20; -fx-background-color: #f4f6f8; }
+.kpi, .panel, .kanban { -fx-background-color: white; -fx-padding: 16; -fx-border-color: #dfe4e8; -fx-border-radius: 4; -fx-background-radius: 4; }
+.kpi { -fx-pref-width: 210; }
+.metric { -fx-font-size: 28px; -fx-font-weight: bold; -fx-text-fill: #173f5f; }
+.muted { -fx-text-fill: #71808a; }
+.warning { -fx-text-fill: #a74b00; -fx-font-weight: bold; }
+.section-title { -fx-font-size: 15px; -fx-font-weight: bold; -fx-padding: 0 0 10 0; }
+.primary { -fx-background-color: #087f5b; -fx-text-fill: white; -fx-font-weight: bold; }
+.tool-bar { -fx-background-color: transparent; -fx-padding: 0; }
+.table-view, .list-view { -fx-border-color: #dfe4e8; -fx-background-radius: 4; }

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.chart.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<ScrollPane fitToWidth="true" xmlns:fx="http://javafx.com/fxml">
+    <VBox spacing="18" styleClass="page">
+        <FlowPane hgap="14" vgap="14">
+            <VBox styleClass="kpi"><Label text="Open Orders" styleClass="muted"/><Label text="--" styleClass="metric"/></VBox>
+            <VBox styleClass="kpi"><Label text="Active Jobs" styleClass="muted"/><Label text="--" styleClass="metric"/></VBox>
+            <VBox styleClass="kpi"><Label text="Low Stock" styleClass="muted"/><Label text="--" styleClass="metric"/></VBox>
+            <VBox styleClass="kpi"><Label text="Available Workers" styleClass="muted"/><Label text="--" styleClass="metric"/></VBox>
+        </FlowPane>
+        <SplitPane dividerPositions="0.5">
+            <LineChart title="Production Output"><xAxis><CategoryAxis label="Day"/></xAxis><yAxis><NumberAxis label="Units"/></yAxis></LineChart>
+            <BarChart title="Inventory by Material"><xAxis><CategoryAxis label="Material"/></xAxis><yAxis><NumberAxis label="Meters"/></yAxis></BarChart>
+        </SplitPane>
+        <HBox spacing="18"><VBox styleClass="panel" HBox.hgrow="ALWAYS"><Label text="Recent Orders" styleClass="section-title"/><TableView prefHeight="220"/></VBox>
+            <VBox styleClass="panel" HBox.hgrow="ALWAYS"><Label text="Recent Production Jobs" styleClass="section-title"/><TableView prefHeight="220"/></VBox></HBox>
+    </VBox>
+</ScrollPane>

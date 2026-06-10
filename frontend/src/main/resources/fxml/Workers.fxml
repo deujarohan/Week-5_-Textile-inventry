@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<VBox spacing="14" styleClass="page" xmlns:fx="http://javafx.com/fxml" fx:controller="com.textile.frontend.controller.WorkerController">
+    <ToolBar><TextField promptText="Search workers"/><Pane HBox.hgrow="ALWAYS"/><Button text="Add worker" styleClass="primary"/><Button text="Refresh" onAction="#refresh"/></ToolBar>
+    <SplitPane dividerPositions="0.68" VBox.vgrow="ALWAYS"><TableView fx:id="table"/><VBox styleClass="panel"><Label text="Workload" styleClass="section-title"/><BarChart><xAxis><CategoryAxis/></xAxis><yAxis><NumberAxis/></yAxis></BarChart></VBox></SplitPane>
+</VBox>

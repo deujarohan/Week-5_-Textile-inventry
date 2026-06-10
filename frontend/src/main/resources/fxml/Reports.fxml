@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<VBox spacing="18" styleClass="page" xmlns:fx="http://javafx.com/fxml" fx:controller="com.textile.frontend.controller.ReportsController">
+    <HBox spacing="12"><DatePicker promptText="From"/><DatePicker promptText="To"/><ComboBox promptText="Report type"/><Button text="Generate" styleClass="primary"/></HBox>
+    <VBox styleClass="panel"><Label text="Inventory Report" styleClass="section-title"/><Label text="Current stock, reorder exposure, and inventory valuation."/><HBox spacing="12"><Hyperlink fx:id="csv"/><Hyperlink fx:id="excel"/><Hyperlink fx:id="pdf"/></HBox></VBox>
+    <VBox styleClass="panel"><Label text="Production and Worker Performance" styleClass="section-title"/><TableView prefHeight="340"/></VBox>
+</VBox>

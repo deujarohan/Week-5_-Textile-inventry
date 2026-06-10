@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<VBox spacing="14" styleClass="page" xmlns:fx="http://javafx.com/fxml" fx:controller="com.textile.frontend.controller.ProductionController">
+    <ToolBar><Button text="Schedule SPT" onAction="#scheduleSpt" styleClass="primary"/><Button text="Schedule EDD" onAction="#scheduleEdd"/><Pane HBox.hgrow="ALWAYS"/><Label fx:id="status" text="Ready" styleClass="muted"/></ToolBar>
+    <HBox spacing="12" VBox.vgrow="ALWAYS">
+        <VBox styleClass="kanban" HBox.hgrow="ALWAYS"><Label text="QUEUED" styleClass="section-title"/><ListView VBox.vgrow="ALWAYS"/></VBox>
+        <VBox styleClass="kanban" HBox.hgrow="ALWAYS"><Label text="IN PROGRESS" styleClass="section-title"/><ListView VBox.vgrow="ALWAYS"/></VBox>
+        <VBox styleClass="kanban" HBox.hgrow="ALWAYS"><Label text="BLOCKED" styleClass="section-title"/><ListView VBox.vgrow="ALWAYS"/></VBox>
+        <VBox styleClass="kanban" HBox.hgrow="ALWAYS"><Label text="COMPLETED" styleClass="section-title"/><ListView VBox.vgrow="ALWAYS"/></VBox>
+    </HBox>
+</VBox>

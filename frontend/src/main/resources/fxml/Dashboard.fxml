@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<BorderPane xmlns:fx="http://javafx.com/fxml" fx:controller="com.textile.frontend.controller.DashboardController">
+    <left>
+        <VBox prefWidth="220" styleClass="sidebar" spacing="8">
+            <Label text="TEXTILE OPS" styleClass="brand"/>
+            <Button text="Overview" onAction="#showOverview" maxWidth="Infinity"/>
+            <Button text="Orders" onAction="#showOrders" maxWidth="Infinity"/>
+            <Button text="Inventory" onAction="#showInventory" maxWidth="Infinity"/>
+            <Button text="Production" onAction="#showProduction" maxWidth="Infinity"/>
+            <Button text="Workers" onAction="#showWorkers" maxWidth="Infinity"/>
+            <Button text="Reports" onAction="#showReports" maxWidth="Infinity"/>
+            <Region VBox.vgrow="ALWAYS"/>
+            <Label text="Connected to API" styleClass="muted"/>
+        </VBox>
+    </left>
+    <center>
+        <VBox>
+            <HBox styleClass="topbar"><Label fx:id="pageTitle" text="Overview" styleClass="page-title"/></HBox>
+            <StackPane fx:id="content" VBox.vgrow="ALWAYS" styleClass="content"/>
+        </VBox>
+    </center>
+</BorderPane>
